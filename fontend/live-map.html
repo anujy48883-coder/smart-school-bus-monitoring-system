@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Live Map</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet"
+        href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+</head>
+<body>
+
+<nav class="nav">
+  <h2>🚌 Tech-Ardpi<span>32</span></h2>
+  <a class="active">Live Map</a>
+</nav>
+
+<div class="container">
+
+  <!-- LEFT PANEL -->
+  <div class="panel">
+    <h3>Speed</h3>
+    <h1 id="speed">0</h1>
+    <p>km/h</p>
+
+    <p><b>Geo-Fence:</b> <span id="zone">---</span></p>
+
+    <button class="panic" onclick="panicAlert()">
+      🚨 DRIVER PANIC BUTTON
+    </button>
+  </div>
+
+  <!-- MAP -->
+  <div id="map"></div>
+</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
